@@ -1,0 +1,5 @@
+colorscheme default
+
+highlight MatchParen term=none cterm=none gui=none ctermfg=Black ctermbg=Yellow
+
+autocmd VimEnter * ++once set t_Co=256 | set notermguicolors | highlight Visual ctermfg=White
